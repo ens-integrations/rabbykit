@@ -16,7 +16,7 @@
     "@rabby-wallet/rabbykit": "workspace:*",
     "@wagmi/connectors": "5.1.10",
     "@wagmi/core": "2.13.5",
-    "viem": "2.21.6"
+    "viem": "2.58.8"
   },
   "packageManager": "pnpm@9.10.0"
 }

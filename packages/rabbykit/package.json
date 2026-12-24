@@ -91,6 +91,7 @@
     "rollup-plugin-typescript2": "^0.35.0",
     "rollup-swc-preserve-directives": "^0.5.0",
     "sass": "^1.69.0",
-    "svelte-preprocess": "^5.0.4"
+    "svelte-preprocess": "^5.0.4",
+    "viem": "2.58.8"
   }
 }
