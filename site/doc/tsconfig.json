@@ -8,6 +8,7 @@
     ],
     "skipLibCheck": true,
     "strict": false,
+    "strictNullChecks": true,
     "esModuleInterop": true,
     "module": "ESNext",
     "moduleResolution": "Bundler",
